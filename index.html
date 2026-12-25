@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="Aditya Linux — an Arch-based Linux project built around a native desktop, thoughtful system design, and a bold industrial identity.">
+  <meta property="og:title" content="Aditya Linux — Unleash the Power">
+  <meta property="og:description" content="A next-generation Linux project. Built from Arch. Shaped by Aditya.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://adityalinux.isroot.in/">
+  <title>Aditya Linux — Unleash the Power</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23e33b48' d='M32 3 60 54H4z'/%3E%3Cpath fill='%23090a0d' d='m32 19 13 25H19z'/%3E%3C/svg%3E">
+  <style>
+    :root{color-scheme:dark;--bg:#090a0d;--panel:#111318;--panel2:#171a20;--line:#292d35;--muted:#a2a7b1;--text:#f4f4f5;--red:#e33b48;--red2:#ff5964;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 75% 8%,#49141b38,transparent 34%),linear-gradient(115deg,transparent 48%,#ffffff04 48.2%,transparent 48.5%)}
+    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#ff727c;font-size:.72rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--red)}
+    .topline{height:3px;background:linear-gradient(90deg,var(--red),#8f2029 42%,transparent)}header{position:sticky;top:0;z-index:20;background:#090a0de8;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:950;letter-spacing:.1em}.mark{width:34px;height:34px;display:grid;place-items:center;background:var(--red);clip-path:polygon(50% 0,100% 100%,0 100%);color:#090a0d;font-weight:1000;font-size:1.1rem;padding-top:8px}.brand small{display:block;color:#8f949e;font-size:.57rem;letter-spacing:.22em;font-weight:700}.navlinks{display:flex;align-items:center;gap:30px;color:#b8bbc2;font-size:.87rem}.navlinks a:hover{color:white}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border:1px solid #ffffff20;border-radius:5px;font-weight:800;font-size:.85rem;transition:.2s ease}.nav-cta,.button.primary{background:var(--red);border-color:var(--red);color:white}.nav-cta:hover,.button.primary:hover{background:var(--red2);transform:translateY(-2px)}.button.secondary:hover{border-color:var(--red);color:#ff8b93}.menu-toggle{display:none;background:none;color:white;border:1px solid var(--line);border-radius:5px;padding:9px}
+    .hero{position:relative;min-height:690px;display:grid;align-items:center;padding:90px 0 100px;overflow:hidden}.hero:after{content:"AD";position:absolute;right:-.02em;top:5%;font-size:clamp(17rem,40vw,36rem);font-weight:1000;letter-spacing:-.12em;line-height:1;color:#ffffff05;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:58px;position:relative;z-index:1}.hero h1{font-size:clamp(3.6rem,8vw,7.3rem);line-height:.91;letter-spacing:-.075em;margin:22px 0 24px;font-weight:1000}.hero h1 span{display:block;color:var(--red);text-shadow:0 0 45px #e33b4828}.hero p{max-width:560px;color:#b5b8c0;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.hero-note{display:flex;align-items:center;gap:10px;color:#858b96;font-size:.75rem;margin-top:26px}.dot{width:7px;height:7px;border-radius:50%;background:#e5a443;box-shadow:0 0 12px #e5a443}
+    .desktop-art{position:relative;padding:20px;border:1px solid #ffffff20;border-radius:10px;background:linear-gradient(145deg,#1c2028,#0d0f13);box-shadow:0 30px 90px #0009,0 0 70px #a31d2b14;transform:perspective(1100px) rotateY(-7deg) rotateX(2deg)}.desktop-art:before{content:"";position:absolute;inset:-1px;border-radius:10px;padding:1px;background:linear-gradient(135deg,#f45a66a8,transparent 45%,#ffffff20);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;pointer-events:none}.screen{aspect-ratio:1.22;position:relative;overflow:hidden;border-radius:5px;background:radial-gradient(ellipse at 72% 28%,#631923,#1b1017 36%,#080a0f 75%)}.screen:before{content:"";position:absolute;width:58%;aspect-ratio:1;right:8%;top:9%;border:1px solid #ff59644a;transform:rotate(45deg);box-shadow:0 0 70px #e33b4820,inset 0 0 70px #e33b4814}.screen:after{content:"";position:absolute;width:43%;aspect-ratio:1;right:16%;top:17%;border:1px solid #ff59646b;transform:rotate(45deg)}.screen-top{position:absolute;z-index:2;left:0;right:0;top:0;height:34px;background:#0b0d12cc;border-bottom:1px solid #ffffff12;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:.55rem;color:#c4c7ce;letter-spacing:.12em}.screen-logo{font-weight:900;color:#ff727c}.screen-dock{position:absolute;z-index:3;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;padding:8px 11px;border:1px solid #ffffff24;border-radius:8px;background:#11141bd9;backdrop-filter:blur(12px)}.screen-dock i{width:23px;height:23px;border-radius:5px;background:linear-gradient(145deg,#f05b66,#72202a);display:block}.screen-dock i:nth-child(2){background:linear-gradient(145deg,#aab2c2,#3d4656)}.screen-dock i:nth-child(3){background:linear-gradient(145deg,#e2b76a,#8a5b24)}.screen-dock i:nth-child(4){background:linear-gradient(145deg,#6aa6bd,#254b61)}.screen-dock i:nth-child(5){background:linear-gradient(145deg,#b4a0d8,#59477c)}.floating-card{position:absolute;z-index:4;left:-25px;bottom:58px;background:#11141beF;border:1px solid #ffffff20;border-radius:7px;padding:12px 15px;box-shadow:0 14px 35px #0009;font-size:.7rem}.floating-card strong{display:block;font-size:.8rem}.floating-card span{color:#9da3af}
+    section{padding:100px 0}.section-head{max-width:670px;margin-bottom:42px}.section-head h2{font-size:clamp(2.2rem,5vw,4rem);line-height:1;letter-spacing:-.06em;margin:15px 0}.section-head p{color:var(--muted);margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{min-height:210px;padding:26px;background:linear-gradient(145deg,#15181e,#0e1014);border:1px solid var(--line);border-radius:7px;transition:.25s}.feature:hover{transform:translateY(-5px);border-color:#8d3039}.feature-icon{width:42px;height:42px;display:grid;place-items:center;color:#ff7b84;background:#e33b481a;border:1px solid #e33b4833;border-radius:6px;font-size:1.15rem}.feature h3{margin:20px 0 7px;font-size:1.05rem}.feature p{margin:0;color:#9da3ae;font-size:.9rem}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.spec-panel{padding:28px;background:#101217;border:1px solid var(--line);border-radius:8px}.spec-row{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid #ffffff12;font-size:.87rem}.spec-row:last-child{border:0}.spec-row span:first-child{color:#8f96a2}.spec-row strong{text-align:right}.copy h2{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1;letter-spacing:-.06em;margin:15px 0}.copy p{color:var(--muted)}.copy .button{margin-top:15px}
+    .release{border:1px solid #4a252b;background:linear-gradient(115deg,#211216,#101217 70%);border-radius:9px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:30px}.release h2{margin:9px 0;font-size:2rem;letter-spacing:-.05em}.release p{color:#b1a8aa;margin:0;max-width:620px}.status{display:inline-flex;align-items:center;gap:8px;color:#f1c17b;font-size:.73rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.status:before{content:"";width:7px;height:7px;background:#e5a443;border-radius:50%}
+    .roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:23px 20px;border-top:2px solid #733039;background:#111318}.step b{color:#ff7781;font-size:.7rem;letter-spacing:.15em}.step h3{margin:13px 0 7px;font-size:1rem}.step p{margin:0;color:#9da3ae;font-size:.84rem}
+    footer{border-top:1px solid #ffffff14;padding:32px 0;color:#858b96;font-size:.8rem}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot-links{display:flex;gap:20px}.foot a:hover{color:white}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr}.hero{padding:75px 0}.desktop-art{max-width:650px;margin:15px auto 0;transform:none}.hero:after{top:28%}.features{grid-template-columns:repeat(2,1fr)}.roadmap{grid-template-columns:repeat(2,1fr)}.release{align-items:flex-start;flex-direction:column}}
+    @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:66px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:18px;background:#0c0e12;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 8px}.nav-cta{margin-top:8px}.hero{min-height:0;padding:70px 0 80px}.hero h1{font-size:clamp(3.5rem,16vw,5.4rem)}.hero p{font-size:1rem}.floating-card{left:-8px;bottom:42px}.desktop-art{padding:10px}.features,.roadmap{grid-template-columns:1fr}.feature{min-height:0}.split{gap:32px}section{padding:75px 0}.release{padding:24px}.release h2{font-size:1.65rem}.foot{align-items:flex-start;flex-direction:column}.foot-links{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Aditya Linux home"><span class="mark">A</span><span>ADITYA LINUX<small>UNLEASH THE POWER</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navlinks">☰ <span class="sr-only">Menu</span></button>
+      <div class="navlinks" id="navlinks">
+        <a href="#features">Features</a><a href="#architecture">Architecture</a><a href="#roadmap">Roadmap</a>
+        <a class="nav-cta" href="https://github.com/TechAdityaBRO/AdityaLinux" target="_blank" rel="noreferrer">View source ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">A new kind of Linux experience</span>
+          <h1>UNLEASH<br>THE <span>POWER.</span></h1>
+          <p>Meet Aditya Linux — an Arch-based system project with a native desktop vision, a focused toolset, and an unapologetically industrial identity.</p>
+          <div class="actions"><a class="button primary" href="#release">Explore the project <span>↘</span></a><a class="button secondary" href="https://github.com/TechAdityaBRO/AdityaLinux" target="_blank" rel="noreferrer">GitHub repository ↗</a></div>
+          <div class="hero-note"><span class="dot"></span> Early development · x86_64 · Arch Linux base</div>
+        </div>
+        <div class="desktop-art reveal" aria-label="Concept artwork of the Aditya Linux desktop">
+          <div class="screen">
+            <div class="screen-top"><span class="screen-logo">▲ ADITYA</span><span>25 DEC · SYSTEM ONLINE</span></div>
+            <div class="screen-dock"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="floating-card"><strong>ADITYA DESKTOP</strong><span>Native Qt interface · Prototype</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="features">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="eyebrow">Built with intent</span><h2>POWERFUL BY DESIGN.</h2><p>A project built in the open, with a clear path from a bootable Arch base to a desktop experience that feels like its own.</p></div>
+        <div class="features">
+          <article class="feature reveal"><div class="feature-icon">⌘</div><h3>Native desktop direction</h3><p>A C++ and Qt desktop prototype — not a website pretending to be an operating system.</p></article>
+          <article class="feature reveal"><div class="feature-icon">◈</div><h3>Arch Linux foundation</h3><p>A rolling-release foundation with an Archiso profile for building an experimental live image.</p></article>
+          <article class="feature reveal"><div class="feature-icon">⬡</div><h3>System-first engineering</h3><p>Kernel, hardware, session, and service work are treated as real engineering milestones.</p></article>
+          <article class="feature reveal"><div class="feature-icon">▤</div><h3>Practical tooling</h3><p>A planned set of networking, storage, diagnostics, and everyday command-line utilities.</p></article>
+          <article class="feature reveal"><div class="feature-icon">⛨</div><h3>Security as a foundation</h3><p>Security, sensible defaults, and transparent system behavior belong in the design from day one.</p></article>
+          <article class="feature reveal"><div class="feature-icon">⌁</div><h3>Open development</h3><p>Source, build scripts, and project progress live in the public GitHub repository.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="architecture">
+      <div class="wrap split">
+        <div class="copy reveal"><span class="eyebrow">Under the hood</span><h2>BUILT FROM THE BASE UP.</h2><p>Aditya Linux currently starts with the Arch Linux ecosystem and an experimental live-image profile. The desktop shell is an early native Qt prototype; it is not yet a complete desktop session or a stable operating-system release.</p><p>The goal is simple: keep the system understandable, keep the components purposeful, and build each layer properly.</p><a class="button secondary" href="https://github.com/TechAdityaBRO/AdityaLinux/tree/main" target="_blank" rel="noreferrer">Browse the code ↗</a></div>
+        <div class="spec-panel reveal">
+          <div class="spec-row"><span>Base</span><strong>Arch Linux</strong></div>
+          <div class="spec-row"><span>Initial target</span><strong>x86_64 PCs</strong></div>
+          <div class="spec-row"><span>Desktop prototype</span><strong>C++ · Qt 6</strong></div>
+          <div class="spec-row"><span>Image tooling</span><strong>Archiso</strong></div>
+          <div class="spec-row"><span>Development model</span><strong>Open source</strong></div>
+          <div class="spec-row"><span>Current stage</span><strong>Early development</strong></div>
+        </div>
+      </div>
+    </section>
+    <section id="release">
+      <div class="wrap">
+        <div class="release reveal">
+          <div><span class="status">In development · No stable release yet</span><h2>THE FIRST BUILD IS TAKING SHAPE.</h2><p>The project is still being assembled and tested. There is no stable ISO download at this stage. Follow the repository for build progress and future release announcements.</p></div>
+          <a class="button primary" href="https://github.com/TechAdityaBRO/AdityaLinux/releases" target="_blank" rel="noreferrer">Release page ↗</a>
+        </div>
+      </div>
+    </section>
+    <section id="roadmap">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="eyebrow">The road ahead</span><h2>ONE MILESTONE AT A TIME.</h2><p>Progress is measured by working system components, not just screenshots.</p></div>
+        <div class="roadmap">
+          <article class="step reveal"><b>01 / FOUNDATION</b><h3>Arch live image</h3><p>Bootable image profile, package selection, and repeatable builds.</p></article>
+          <article class="step reveal"><b>02 / DESKTOP</b><h3>Live desktop session</h3><p>Bring up the native desktop automatically and connect real system actions.</p></article>
+          <article class="step reveal"><b>03 / SYSTEM</b><h3>Hardware & services</h3><p>Improve device support, networking, storage, session behavior, and security.</p></article>
+          <article class="step reveal"><b>04 / RELEASE</b><h3>Tested public builds</h3><p>Boot-test, document, and publish builds only when they are ready to share.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><a class="brand" href="#top"><span class="mark">A</span><span>ADITYA LINUX<small>UNLEASH THE POWER</small></span></a><span>© <span id="year"></span> Aditya Linux Project · Built in the open.</span><div class="foot-links"><a href="https://github.com/TechAdityaBRO/AdityaLinux">GitHub</a><a href="https://github.com/TechAdityaBRO/AdityaLinux/issues">Issues</a><a href="#top">Back to top ↑</a></div></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.navlinks');
+    menuButton.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
